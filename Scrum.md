@@ -42,3 +42,5 @@ Trên đây là hình minh hoạ vể scrum of scrum. Các thành viên này đ�
 * Mỗi Scrum ở team 2 sẽ tiếp tục cử ra một đại diện để tham gia vào một nhóm với trách nhiệm là kết nối, báo cáo tình hình công việc giữa các nhóm và hình thành Scrum team 3 (team 3, còn gọi là Scrum of Scrums team 2).
 * Các nhóm Scrum team 1 là một nhóm Scrum tiêu chuẩn, các thành viên luôn làm việc cùng nhau và gắn kết với nhau. Các nhóm Scrum team 2, 3 gồm các thành viên không cố định được xem là Scrum ảo.
 
+https://www.atoha.com/blogs/kien-thuc/scrum-of-scrums
+
