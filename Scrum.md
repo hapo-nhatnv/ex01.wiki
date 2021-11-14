@@ -28,9 +28,17 @@ Là người có hiểu biết sâu sắc về Scrum và đảm bảo nhóm có 
 Một nhóm liên chức năng (cross-functional) tự quản lý để tiến hành chuyển đổi các yêu cầu được tổ chức trong Product Backlog thành chức năng của hệ thống.
 ## 5. Scrum of scrum
 
-5.1 Scrum of scrum là gì ?
-Scrum of Scrums là một kỹ thuật nhanh nhạy được mở rộng cung cấp một cách để kết nối nhiều nhóm cần làm việc cùng nhau để đưa ra các giải pháp phức tạp.
-Nó giúp các nhóm phát triển và cung cấp các sản phẩm phức tạp thông qua tính minh bạch, kiểm tra và thích ứng trên quy mô lớn. Nó đặc biệt thành công khi tất cả các thành viên nhóm scrum có hiệu suất cao làm việc hướng tới một mục tiêu chung, có sự tin tưởng, tôn trọng và hoàn toàn phù hợp.
-Để hỗ trợ điều này, quy mô nhóm là rất quan trọng. Nghiên cứu từ Hackman và Vidmar cho thấy 4,6 người là “quy mô nhóm hoàn hảo”, về mặt lý thuyết. Các nhóm quá nhỏ hoặc quá lớn có thể gặp khó khăn trong việc phân phối các sản phẩm phức tạp.
-Quy mô nhóm càng lớn, càng có nhiều đường dây liên lạc giữa các thành viên trong nhóm, khiến việc tạo niềm tin và mục đích chung càng khó khăn hơn.
-IMG
+1. Scrum of scrum (sos) là gì ?
+* Đối với các dự án Scrum có quy mô lớn, rất đông thành viên thì việc phối hợp đòi hỏi phải có một phương án kết nối phù hợp. Bởi khi dự án Scrum có quy mô nhóm càng lớn, đường dây liên lạc giữa các thành viên trong nhóm càng nhiều, khiến việc trao đổi thông tin, tạo niềm tin và hướng đến mục đích chung sẽ trở nên khó khăn hơn. Do đó, việc chia một nhóm rất lớn thành hai hoặc ba hoặc nhiều nhóm nhỏ hơn có thể giúp cải thiện việc liên kết thông suốt trong quản lý và duy trì kết quả như mong muốn.
+* Scrum of Scrums (Scrum của các Scrum) là một kỹ thuật để triển khai Scrum cho những nhóm lớn (hơn mười người), bằng việc chia các nhóm thành những đội Agile gồm từ 5-10 thành viên.Số lượng thành viên trong nhóm cũng đóng vai trò quan trọng trong việc triển khai sos, quá ít hay quá nhiều cũng không tốt (thường là 3 đến 9 thành viên mỗi nhóm), phải đảm bảo công việc giữa các nhóm phải tích hợp được với nhau, chánh bị chồng chéo công việc.
+2. Mục đích của scrum of scrum: 
+* Mục đích để liên kết các nhóm nhỏ, các nhóm cần đảm báo sản phẩm của mình cần được phối hợp ở cuối mỗi sprint, điều này có thể liên quan đến hai hoặc nhiều nhóm làm việc cùng nhau trong cùng một thời gian, đàm phán các công việc, phân chia ranh giới trách nhiệm. Đảm bảo phù hợp với giao tiếp giữa các nhóm
+* Các tổ chức thường sử dụng cách tiếp cận này như một bước đầu tiên để mở rộng quy mô linh hoạt và tổ chức phân phối các sản phẩm phức tạp và lớn hơn.
+
+![wissen-scrum-teams-scrum-of-scrums](https://user-images.githubusercontent.com/85858241/141688119-f11aabe3-6616-4f10-b943-2d8b2b571630.png)
+
+Trên đây là hình minh hoạ vể scrum of scrum. Các thành viên này được phân chia thành nhiều nhóm Scrum tương ứng với 6->7 thành viên cho mỗi nhóm
+* Mỗi nhóm ở team 1 cử ra 1 đại diện, các đại diện lại có trách nhiệm là kết nối, báo cáo tình hình công việc giữa các nhóm và hình thành Scrum mới (team 2).
+* Mỗi Scrum ở team 2 sẽ tiếp tục cử ra một đại diện để tham gia vào một nhóm với trách nhiệm là kết nối, báo cáo tình hình công việc giữa các nhóm và hình thành Scrum team 3 (team 3, còn gọi là Scrum of Scrums team 2).
+* Các nhóm Scrum team 1 là một nhóm Scrum tiêu chuẩn, các thành viên luôn làm việc cùng nhau và gắn kết với nhau. Các nhóm Scrum team 2, 3 gồm các thành viên không cố định được xem là Scrum ảo.
+
