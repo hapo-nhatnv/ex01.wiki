@@ -28,6 +28,9 @@ Là người có hiểu biết sâu sắc về Scrum và đảm bảo nhóm có 
 Một nhóm liên chức năng (cross-functional) tự quản lý để tiến hành chuyển đổi các yêu cầu được tổ chức trong Product Backlog thành chức năng của hệ thống.
 ## 5. Scrum of scrum
 
-Scrum of Scrums (Scrum của các Scrum) là một kỹ thuật để triển khai Scrum cho những nhóm lớn (hơn mười người), bằng việc chia các nhóm thành những đội Agile gồm từ 5-10 thành viên. Sau mỗi buổi Scrum Hằng ngày của nhóm con, các đội Agile cử một thành viên làm “đại sứ” để tham dự Daily meeting với các đại sứ đến từ các đội Agile khác, được gọi là Scrum of Scrums.
-
-Scrum of Scrums tiến hành như một buổi Scrum Hằng ngày bình thường, và các đại sứ thay mặt cho đội của mình tiến hành báo cáo những thứ đã hoàn thành, những thứ sẽ làm tiếp theo và các trở ngại. Việc giải quyết các trở ngại được kỳ vọng tập trung vào các thách thức trong việc phối hợp giữa các đội; các giải pháp có thể đòi hỏi phải phù hợp với giao tiếp giữa các đội, các ranh giới trách nhiệm đã thương lượng, v.v..
+5.1 Scrum of scrum là gì ?
+Scrum of Scrums là một kỹ thuật nhanh nhạy được mở rộng cung cấp một cách để kết nối nhiều nhóm cần làm việc cùng nhau để đưa ra các giải pháp phức tạp.
+Nó giúp các nhóm phát triển và cung cấp các sản phẩm phức tạp thông qua tính minh bạch, kiểm tra và thích ứng trên quy mô lớn. Nó đặc biệt thành công khi tất cả các thành viên nhóm scrum có hiệu suất cao làm việc hướng tới một mục tiêu chung, có sự tin tưởng, tôn trọng và hoàn toàn phù hợp.
+Để hỗ trợ điều này, quy mô nhóm là rất quan trọng. Nghiên cứu từ Hackman và Vidmar cho thấy 4,6 người là “quy mô nhóm hoàn hảo”, về mặt lý thuyết. Các nhóm quá nhỏ hoặc quá lớn có thể gặp khó khăn trong việc phân phối các sản phẩm phức tạp.
+Quy mô nhóm càng lớn, càng có nhiều đường dây liên lạc giữa các thành viên trong nhóm, khiến việc tạo niềm tin và mục đích chung càng khó khăn hơn.
+IMG
