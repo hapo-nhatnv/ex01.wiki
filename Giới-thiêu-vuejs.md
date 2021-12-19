@@ -7,7 +7,7 @@ Theo trang chủ của Vue.js, Vue.js là một framework linh động dùng đ�
 * Javascript: vì VueJs được xây dựng và phát triển dựa trên javascript nên cần tìm hiểu js cơ bản trước khi học vuejs
 * Webbase: Chỉ cần biết cơ bản HTML CSS, mục đích là để dựng giao diện chức năng thôi.
 
-## Mô hình MVVM
+## Mô hình MVVM trong vuejs
 MVVM là viết tắt của Model-View-View Model
 
 ![mo-hinh-mvvm-trong-vuejs](https://user-images.githubusercontent.com/85858241/146682678-28194aa7-faae-4cf4-82ff-2b9a08fe9c78.jpg)
