@@ -16,6 +16,19 @@ MVVM là viết tắt của Model-View-View Model
 * View: Tương tự trong mô hình MVC, View là phần giao diện của ứng dụng để hiển thị dữ liệu và nhận tương tác của người dùng. Một điểm khác biệt so với các ứng dụng truyền thống là View trong mô hình này tích cực hơn. Nó có khả năng thực hiện các hành vi và phản hồi lại người dùng thông qua tính năng binding, command.
 * ViewModel: Lớp trung gian giữa View và Model, Vuejs tập trung vào lớp ViewModel của mẫu MVVM, nó kết nối View và Model thông qua các ràng buộc dữ liệu hai chiều. Nó chứa các mã lệnh cần thiết để thực hiện data binding, command.
 
+## Ưu và nhược điểm của VueJs
+
+![Screenshot from 2021-12-20 08-00-59](https://user-images.githubusercontent.com/85858241/146697896-d1805e68-cafe-400c-853b-fe78396af742.png)
+
+VueJs được các nhà phát triển sử dụng phổ biến bởi những ưu điểm sau:
+* Trang web nhẹ, tốc độ xử lý cực nhanh bởi được Render, xử lý bằng Javascript.
+* Đơn giản, dễ học và dễ áp dụng trong các dự án, đặc biệt là với newbie
+* Có khả năng xử lý các render thuộc server thành file Js tĩnh
+* Kho thư viện lớn, hỗ trợ xây dựng giao diện một cách nhanh chóng, hoàn hảo
+* Dung lượng tải thấp, giúp tốc độ tải trang nhanh hơn
+* Tích hợp các tính năng ưu việt của nhiều framework đối thủ, giúp tối ưu hóa hiệu suất làm việc.
+
+Tuy nhiên, VueJS lại có nhược điểm liên quan đến SEO. Khi tiến hành công việc SEO trên các website, ứng dụng được tạo lập bởi framework này sẽ khó khăn hơn.
 ## Cài đặt VueJS
 Nếu bạn đã biết về jquery cũng như cách cài đặt của nó thì đối với VueJs cũng vậy, sau đây là 3 cách cài đặt vuejs.
 * Cách 1: Sử dụng CDN
@@ -38,4 +51,9 @@ Câu lệnh cài đặt vue bằng NPM:
 ```
 npm install vue
 ```
-_Tham khảo_: https://vuejs.org/v2/guide/installation.html
+_Tham khảo cách cài đặt tại_: https://vuejs.org/v2/guide/installation.html
+
+## Tài liệu tham khảo 
+* https://vuejs.org/
+* https://viblo.asia/p/gioi-thieu-framework-vuejs-gDVK2m0X5Lj
+* https://topdev.vn/blog/gioi-thieu-framework-vue-js/
